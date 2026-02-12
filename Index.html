@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Teknologi Web Development 2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 2em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-size: 1.5em;
+        }
+        
+        h4 {
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .stat-box {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .stat-box strong {
+            color: #667eea;
+            font-size: 1.1em;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        table thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        table th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        table tbody tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        table tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .source-link {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            padding: 5px 10px;
+            border: 1px solid #667eea;
+            border-radius: 5px;
+            margin: 5px 5px 5px 0;
+            transition: all 0.3s;
+            font-size: 0.9em;
+        }
+        
+        .source-link:hover {
+            background: #667eea;
+            color: white;
+        }
+        
+        .sources-section {
+            background: #f8f9fa;
+            padding: 30px;
+            margin-top: 40px;
+            border-radius: 10px;
+        }
+        
+        .sources-section h3 {
+            margin-top: 0;
+        }
+        
+        .key-finding {
+            background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LAPORAN TEKNOLOGI WEB DEVELOPMENT 2025</h1>
+            <p>Bahasa Pemrograman, Framework, dan Database di Dunia</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Berdasarkan Data dari Stack Overflow, TIOBE Index, State of JavaScript, dan Sumber Terpercaya Lainnya</p>
+        </header>
+
+        <div class="content">
+            <h2>📊 Ringkasan Eksekutif</h2>
+            <p>Laporan ini menyajikan analisis komprehensif tentang penggunaan bahasa pemrograman, framework, dan database di tahun 2025. Data dikumpulkan dari berbagai sumber terpercaya termasuk Stack Overflow Developer Survey 2025 (49,000+ responden dari 177 negara), TIOBE Programming Community Index, State of JavaScript 2025, dan berbagai jurnal teknologi terkemuka.</p>
+
+            <div class="key-finding">
+                <h4>🔑 Temuan Utama 2025:</h4>
+                <ul>
+                    <li><strong>Python</strong> mengalami pertumbuhan tercepat (+7 poin persentase), didorong oleh AI boom</li>
+                    <li><strong>JavaScript</strong> tetap bahasa paling banyak digunakan (66% developer)</li>
+                    <li><strong>TypeScript</strong> mencapai 38.5% adoption, menjadi standar untuk enterprise applications</li>
+                    <li><strong>PostgreSQL</strong> mendominasi database dengan pertumbuhan terbesar (+6.9 poin)</li>
+                    <li><strong>Docker</strong> melonjak +17 poin, menjadi near-universal tool</li>
+                </ul>
+            </div>
+
+            <!-- SECTION 1: BAHASA FRONTEND -->
+            <h2>1. BAHASA PEMROGRAMAN FRONTEND</h2>
+            
+            <h3>1.1 Overview</h3>
+            <p>Frontend development di 2025 didominasi oleh tiga bahasa inti: HTML, CSS, dan JavaScript, dengan TypeScript sebagai superset JavaScript yang semakin populer untuk aplikasi skala besar.</p>
+
+            <h3>1.2 Data Penggunaan Bahasa Frontend 2025</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bahasa</th>
+                        <th>Tingkat Penggunaan</th>
+                        <th>Pertumbuhan</th>
+                        <th>Use Case Utama</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>JavaScript</strong></td>
+                        <td>66% (Stack Overflow 2025)<br>68% (Professional Developers)</td>
+                        <td>Stabil</td>
+                        <td>Interactive web apps, SPAs, Full-stack development</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HTML</strong></td>
+                        <td>61.9%</td>
+                        <td>Stabil</td>
+                        <td>Web structure, content markup</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CSS</strong></td>
+                        <td>61.9%</td>
+                        <td>Stabil</td>
+                        <td>Styling, responsive design</td>
+                    </tr>
+                    <tr>
+                        <td><strong>TypeScript</strong></td>
+                        <td>38.5% (All developers)<br>39% (Developer interest)<br>78% satisfaction rate</td>
+                        <td>+Tinggi (fastest-growing)</td>
+                        <td>Large-scale apps, Enterprise applications</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="stat-box">
+                <strong>TypeScript Milestone 2025:</strong> TypeScript menjadi bahasa paling banyak digunakan di GitHub (berdasarkan contributor count) untuk pertama kalinya pada Agustus 2025, melampaui Python dengan selisih ~42,000 contributors.
+            </div>
+
+            <h3>1.3 Analisis Tren</h3>
+            
+            <h4>JavaScript: The Evergreen Foundation</h4>
+            <ul>
+                <li><strong>Dominasi Web:</strong> JavaScript tetap menjadi bahasa paling esensial untuk frontend development, digunakan di 98% website</li>
+                <li><strong>Full-Stack Capability:</strong> Dengan Node.js, JavaScript memungkinkan pengembangan full-stack dalam satu bahasa</li>
+                <li><strong>Ecosystem Matang:</strong> NPM ecosystem tumbuh 15% YoY dengan library untuk setiap kebutuhan</li>
+                <li><strong>Framework Support:</strong> Mendukung React, Vue, Angular, dan framework modern lainnya</li>
+            </ul>
+
+            <h4>TypeScript: The Enterprise Standard</h4>
+            <ul>
+                <li><strong>Rapid Adoption:</strong> Dari optional tool menjadi industry standard untuk enterprise development</li>
+                <li><strong>Framework Default:</strong> Next.js, NestJS, dan Remix mengadopsi TypeScript by default</li>
+                <li><strong>Developer Satisfaction:</strong> 78% developers yang menggunakan TypeScript ingin terus menggunakannya (Stack Overflow 2022-2025)</li>
+                <li><strong>Corporate Backing:</strong> Microsoft, Slack, Asana, Airbnb menggunakan TypeScript untuk core applications</li>
+                <li><strong>VS Code Effect:</strong> VS Code (dibangun dengan TypeScript) menjadi IDE paling populer, menciptakan adoption feedback loop</li>
+            </ul>
+
+            <h4>HTML & CSS: The Unchanging Foundation</h4>
+            <ul>
+                <li><strong>Universal Requirement:</strong> Tetap menjadi fondasi yang tidak tergantikan untuk semua web development</li>
+                <li><strong>Modern Evolution:</strong> HTML5 semantic elements dan CSS Grid/Flexbox menjadi standar</li>
+                <li><strong>Preprocessors:</strong> Sass, Less, dan CSS-in-JS memperluas capabilities tanpa mengganti CSS core</li>
+            </ul>
+
+            <h3>1.4 Sumber Data</h3>
+            <div class="sources-section">
+                <a href="https://survey.stackoverflow.co/2025/technology" class="source-link" target="_blank">Stack Overflow Developer Survey 2025</a>
+                <a href="https://roadmap.sh/frontend/languages" class="source-link" target="_blank">Frontend Languages Roadmap 2025</a>
+                <a href="https://www.carmatec.com/blog/typescript-vs-javascript-which-one-to-choose/" class="source-link" target="_blank">TypeScript vs JavaScript 2025 - Carmatec</a>
+                <a href="https://www.aalpha.net/blog/typescript-vs-javascript-differences/" class="source-link" target="_blank">TypeScript vs JavaScript Differences - Aalpha</a>
+                <a href="https://litslink.com/blog/6-best-front-end-web-development-languages-in-2024" class="source-link" target="_blank">Best Frontend Languages 2025 - Litslink</a>
+                <a href="https://www.hellobizmia.com/insights/best-frontend-languages" class="source-link" target="_blank">14 Best Frontend Languages - Bizmia</a>
+            </div>
+
+            <!-- SECTION 2: BAHASA BACKEND -->
+            <h2>2. BAHASA PEMROGRAMAN BACKEND</h2>
+            
+            <h3>2.1 Overview</h3>
+            <p>Backend development di 2025 menunjukkan diversifikasi yang kuat dengan Python memimpin pertumbuhan, sementara Java, JavaScript (Node.js), dan bahasa emerging seperti Go dan Rust mendapat momentum signifikan.</p>
+
+            <h3>2.2 Data Penggunaan Bahasa Backend 2025</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bahasa</th>
+                        <th>Tingkat Penggunaan</th>
+                        <th>Pertumbuhan YoY</th>
+                        <th>Karakteristik Utama</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Python</strong></td>
+                        <td>48.07% (Stack Overflow)<br>21.81% (TIOBE Index)<br>34.24% (PYPL)</td>
+                        <td>+7 poin (tertinggi)<br>+3.5% (PYPL)</td>
+                        <td>AI/ML, Data Science, Backend APIs, Automation</td>
+                    </tr>
+                    <tr>
+                        <td><strong>JavaScript (Node.js)</strong></td>
+                        <td>65.36% (most used)<br>40.8% (Node.js backend)</td>
+                        <td>Stabil</td>
+                        <td>Full-stack development, Real-time apps, Microservices</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Java</strong></td>
+                        <td>33.27%<br>14.23% (PYPL)</td>
+                        <td>+0.9%</td>
+                        <td>Enterprise apps, Android development, Legacy systems</td>
+                    </tr>
+                    <tr>
+                        <td><strong>C#</strong></td>
+                        <td>28.8% (Professional)<br>64.1% (Admired)</td>
+                        <td>Stabil</td>
+                        <td>.NET applications, Windows development, Unity games</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Go</strong></td>
+                        <td>7th in TIOBE (dari 11th)<br>12% API calls</td>
+                        <td>+Signifikan<br>3rd fastest-growing on GitHub</td>
+                        <td>Cloud-native, Microservices, DevOps tools</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Rust</strong></td>
+                        <td>Rank 13 TIOBE<br>72% Admired</td>
+                        <td>+0.34%</td>
+                        <td>Systems programming, Performance-critical apps, WebAssembly</td>
+                    </tr>
+                    <tr>
+                        <td><strong>PHP</strong></td>
+                        <td>Legacy dominance</td>
+                        <td>Declining</td>
+                        <td>CMS (WordPress), eCommerce, Legacy web apps</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.3 Analisis Detail per Bahasa</h3>
+            
+            <h4>Python: The AI & Data Science King</h4>
+            <div class="stat-box">
+                <strong>Key Stats:</strong>
+                <ul>
+                    <li>Pertumbuhan +7 poin persentase (2024-2025) - terbesar untuk bahasa major</li>
+                    <li>64,000+ job openings di US (tertinggi, mengalahkan Java 43,000+ dan JavaScript 30,000+)</li>
+                    <li>Overtook JavaScript sebagai most-used language di GitHub (22.5% YoY growth)</li>
+                    <li>Market share puncak: 26.98% (Juli 2025)</li>
+                </ul>
+                <strong>Use Cases:</strong>
+                <ul>
+                    <li><strong>AI/ML:</strong> TensorFlow, PyTorch, scikit-learn menjadi standar industri</li>
+                    <li><strong>Data Science:</strong> Pandas, NumPy, Matplotlib untuk analisis data</li>
+                    <li><strong>Web Backend:</strong> Django dan Flask untuk rapid development</li>
+                    <li><strong>Automation:</strong> Scripts untuk repetitive tasks di berbagai industri</li>
+                </ul>
+            </div>
+
+            <h4>JavaScript (Node.js): The Full-Stack Solution</h4>
+            <div class="stat-box">
+                <strong>Key Stats:</strong>
+                <ul>
+                    <li>65.36% most commonly used programming language overall</li>
+                    <li>40.8% backend usage dengan Node.js</li>
+                    <li>NPM ecosystem: +15% YoY growth</li>
+                </ul>
+                <strong>Strengths:</strong>
+                <ul>
+                    <li><strong>Single Language Stack:</strong> Frontend + Backend dalam satu bahasa</li>
+                    <li><strong>Event-Driven Architecture:</strong> Ideal untuk real-time applications</li>
+                    <li><strong>Rich Ecosystem:</strong> Express.js, NestJS, Fastify untuk berbagai use cases</li>
+                    <li><strong>Corporate Usage:</strong> Netflix, Uber, PayPal menggunakan Node.js</li>
+                </ul>
+            </div>
+
+            <h4>Go (Golang): The Cloud-Native Champion</h4>
+            <div class="stat-box">
+                <strong>Key Stats:</strong>
+                <ul>
+                    <li>Naik dari rank 11 ke rank 7 di TIOBE Index (2024-2025)</li>
+                    <li>3rd fastest-growing language on GitHub</li>
+                    <li>12% of automated API calls (naik dari 8.4%)</li>
+                </ul>
+                <strong>Real-World Impact:</strong>
+                <ul>
+                    <li><strong>Netflix:</strong> Backend services untuk API requests dan data handling</li>
+                    <li><strong>Uber:</strong> 99.99% reduction in latency outliers setelah migrasi dari Node.js</li>
+                    <li><strong>Use Cases:</strong> Microservices, cloud infrastructure, DevOps tools</li>
+                </ul>
+                <strong>Why Go Wins:</strong>
+                <ul>
+                    <li>Single binary compilation tanpa runtime dependencies</li>
+                    <li>Built-in concurrency dengan goroutines</li>
+                    <li>Minimal memory per task untuk concurrent operations</li>
+                </ul>
+            </div>
+
+            <h4>Rust: The Performance & Safety Leader</h4>
+            <div class="stat-box">
+                <strong>Key Stats:</strong>
+                <ul>
+                    <li>72% admiration rate - tertinggi untuk bahasa programming</li>
+                    <li>83% current users plan to continue using it</li>
+                    <li>Job postings +35% YoY</li>
+                    <li>Salaries 15-20% higher than similar roles</li>
+                </ul>
+                <strong>Use Cases:</strong>
+                <ul>
+                    <li>Systems programming dengan memory safety</li>
+                    <li>Cloud infrastructure dan containerization</li>
+                    <li>WebAssembly untuk high-performance web apps</li>
+                    <li>Embedded systems dan IoT</li>
+                </ul>
+            </div>
+
+            <h4>Java: The Enterprise Stalwart</h4>
+            <div class="stat-box">
+                <strong>Why Java Persists:</strong>
+                <ul>
+                    <li><strong>Enterprise Standard:</strong> Decades of battle-tested reliability</li>
+                    <li><strong>Spring Boot:</strong> Modernized developer experience</li>
+                    <li><strong>Cross-Platform:</strong> "Write once, run anywhere" tetap relevan</li>
+                    <li><strong>Corporate Lock-in:</strong> Large organizations heavily invested in JVM ecosystem</li>
+                </ul>
+                <strong>Challenges:</strong>
+                <ul>
+                    <li>Verbose code dibanding Python atau Go</li>
+                    <li>Higher memory usage dan slower startup times</li>
+                    <li>Competition dari modern alternatives</li>
+                </ul>
+            </div>
+
+            <h3>2.4 Language Selection Guide</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Skenario</th>
+                        <th>Rekomendasi Bahasa</th>
+                        <th>Alasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AI/ML Applications</td>
+                        <td>Python</td>
+                        <td>TensorFlow, PyTorch, extensive libraries</td>
+                    </tr>
+                    <tr>
+                        <td>Real-time Apps</td>
+                        <td>Node.js, Go</td>
+                        <td>Event-driven, low latency, high concurrency</td>
+                    </tr>
+                    <tr>
+                        <td>Enterprise Systems</td>
+                        <td>Java, C#</td>
+                        <td>Mature ecosystem, corporate support, reliability</td>
+                    </tr>
+                    <tr>
+                        <td>Microservices</td>
+                        <td>Go, Node.js</td>
+                        <td>Lightweight, fast startup, container-friendly</td>
+                    </tr>
+                    <tr>
+                        <td>Performance-Critical</td>
+                        <td>Rust, C++, Go</td>
+                        <td>Memory safety, speed, low-level control</td>
+                    </tr>
+                    <tr>
+                        <td>Full-Stack Development</td>
+                        <td>JavaScript/TypeScript</td>
+                        <td>Single language for frontend & backend</td>
+                    </tr>
+                    <tr>
+                        <td>Rapid Prototyping</td>
+                        <td>Python, Ruby, Node.js</td>
+                        <td>Fast development, expressive syntax</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.5 Sumber Data</h3>
+            <div class="sources-section">
+                <a href="https://survey.stackoverflow.co/2025/technology" class="source-link" target="_blank">Stack Overflow Developer Survey 2025</a>
+                <a href="https://www.tiobe.com/tiobe-index/" class="source-link" target="_blank">TIOBE Programming Community Index</a>
+                <a href="https://pypl.github.io/" class="source-link" target="_blank">PYPL PopularitY of Programming Language</a>
+                <a href="https://www.secondtalent.com/resources/top-programming-usage-statistics/" class="source-link" target="_blank">Top Programming Usage Statistics 2025</a>
+                <a href="https://business.daily.dev/resources/programming-language-trends-what-developers-are-using-now" class="source-link" target="_blank">Programming Language Trends 2025</a>
+                <a href="https://www.index.dev/blog/most-popular-programming-languages-" class="source-link" target="_blank">20 Most Popular Programming Languages</a>
+                <a href="https://lemon.io/blog/most-popular-programming-languages/" class="source-link" target="_blank">Top Programming Languages to Learn 2025</a>
+                <a href="https://www.ishir.com/blog/75047/your-guide-to-the-top-15-backend-languages-for-2023.htm" class="source-link" target="_blank">Top Backend Languages 2025</a>
+                <a href="https://talent500.com/blog/backend-2025-nodejs-python-go-java-comparison/" class="source-link" target="_blank">Backend 2025: Node.js vs Python vs Go vs Java</a>
+            </div>
+
+            <!-- SECTION 3: FRAMEWORK -->
+            <h2>3. FRAMEWORK WEB DEVELOPMENT</h2>
+            
+            <h3>3.1 Frontend Frameworks</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Framework</th>
+                        <th>Penggunaan</th>
+                        <th>Kepuasan</th>
+                        <th>Karakteristik</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>React</strong></td>
+                        <td>44.7% (SO 2025)<br>69.9% (State of Frontend)</td>
+                        <td>52.1% Admired</td>
+                        <td>Component-based, Virtual DOM, Largest ecosystem</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Next.js</strong></td>
+                        <td>52.9% (React users)</td>
+                        <td>Tinggi</td>
+                        <td>SSR, SSG, Full-stack React framework</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Angular</strong></td>
+                        <td>18.2%</td>
+                        <td>44.7% Admired</td>
+                        <td>TypeScript-based, Enterprise-grade, Full framework</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Vue.js</strong></td>
+                        <td>17.6%</td>
+                        <td>50.9% Admired</td>
+                        <td>Progressive framework, Easy learning curve</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Svelte</strong></td>
+                        <td>7.2%</td>
+                        <td>62.4% Admired (tertinggi)</td>
+                        <td>Compiler-based, No virtual DOM, Minimal bundle size</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Astro</strong></td>
+                        <td>25% adoption</td>
+                        <td>Growing fast</td>
+                        <td>Static site generation, Island architecture</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Qwik</strong></td>
+                        <td>4.1%</td>
+                        <td>24.3% interest</td>
+                        <td>Resumability, Instant loading, Performance-first</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>3.2 Backend Frameworks</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Framework</th>
+                        <th>Bahasa</th>
+                        <th>Popularitas</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Django</strong></td>
+                        <td>Python</td>
+                        <td>82,524 GitHub stars (#1)</td>
+                        <td>Full-featured web framework, Admin panel, ORM</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Laravel</strong></td>
+                        <td>PHP</td>
+                        <td>80,063 GitHub stars (#2)</td>
+                        <td>Elegant syntax, MVC architecture, Eloquent ORM</td>
+                    </tr>
+                    <tr>
+                        <td><strong>NestJS</strong></td>
+                        <td>TypeScript</td>
+                        <td>69,908 GitHub stars (#3)</td>
+                        <td>Enterprise Node.js, Microservices, TypeScript-first</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Express.js</strong></td>
+                        <td>JavaScript</td>
+                        <td>Dominant in Node.js</td>
+                        <td>Minimal, flexible, unopinionated framework</td>
+                    </tr>
+                    <tr>
+                        <td><strong>FastAPI</strong></td>
+                        <td>Python</td>
+                        <td>+5% growth (tertinggi)</td>
+                        <td>Modern, fast, automatic API docs, async support</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Spring Boot</strong></td>
+                        <td>Java</td>
+                        <td>Enterprise standard</td>
+                        <td>Production-ready, Microservices, Cloud-native</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ruby on Rails</strong></td>
+                        <td>Ruby</td>
+                        <td>Stable, mature</td>
+                        <td>Convention over configuration, Rapid development</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ASP.NET Core</strong></td>
+                        <td>C#</td>
+                        <td>High performance</td>
+                        <td>Cross-platform, Cloud-native, Enterprise apps</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="stat-box">
+                <strong>Framework Performance Ranking 2025:</strong><br>
+                1. ASP.NET Core (C#) - High-performance, cloud-native<br>
+                2. Fiber (Go) - Extreme throughput<br>
+                3. Actix (Rust) - Performance powerhouse<br>
+                4. Spring Boot (Java) - Enterprise standard<br>
+                5. FastAPI (Python) - Fast Python APIs
+            </div>
+
+            <h3>3.3 Tren Framework 2025</h3>
+            
+            <h4>React Ecosystem Maturity</h4>
+            <ul>
+                <li>React tetap #1 dengan ekosistem terlengkap</li>
+                <li>Next.js menjadi de facto framework untuk production React apps</li>
+                <li>Server Components mengubah paradigma rendering</li>
+                <li>Ecosystem stability: Developer rata-rata hanya gunakan 2.6 frontend frameworks</li>
+            </ul>
+
+            <h4>Performance-First Movement</h4>
+            <ul>
+                <li>Svelte: Highest satisfaction (62.4%) dengan compiler-based approach</li>
+                <li>Astro: Island architecture untuk partial hydration</li>
+                <li>Qwik: Resumability untuk instant loading</li>
+                <li>Solid: Fine-grained reactivity tanpa Virtual DOM overhead</li>
+            </ul>
+
+            <h4>Backend Framework Evolution</h4>
+            <ul>
+                <li>FastAPI: +5% growth, fastest-growing Python framework</li>
+                <li>NestJS: TypeScript-first approach untuk enterprise Node.js</li>
+                <li>Django & Laravel: Tetap dominan dengan GitHub stars tertinggi</li>
+                <li>Express.js: Masih de facto standard untuk Node.js meski ada alternatif lebih cepat</li>
+            </ul>
+
+            <h3>3.4 Sumber Data</h3>
+            <div class="sources-section">
+                <a href="https://survey.stackoverflow.co/2025/technology" class="source-link" target="_blank">Stack Overflow Developer Survey 2025</a>
+                <a href="https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/" class="source-link" target="_blank">State of JavaScript 2025</a>
+                <a href="https://tsh.io/blog/javascript-frameworks-frontend-development" class="source-link" target="_blank">JavaScript Frameworks 2025 - TSH.io</a>
+                <a href="https://www.netguru.com/blog/backend-frameworks" class="source-link" target="_blank">Backend Frameworks 2025 - Netguru</a>
+            </div>
+
+            <!-- SECTION 4: DATABASE -->
+            <h2>4. DATABASE MANAGEMENT SYSTEMS</h2>
+            
+            <h3>4.1 Data Penggunaan Database 2025</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Database</th>
+                        <th>Penggunaan 2025</th>
+                        <th>Penggunaan 2024</th>
+                        <th>Pertumbuhan</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>PostgreSQL</strong></td>
+                        <td>55.6%<br>58.2% (Pro developers)</td>
+                        <td>48.7%</td>
+                        <td>+6.9% (tertinggi)</td>
+                        <td>Relational, Open-source</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MySQL</strong></td>
+                        <td>40.5%<br>52.5% (market share)</td>
+                        <td>Higher</td>
+                        <td>Declining</td>
+                        <td>Relational, Open-source</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SQLite</strong></td>
+                        <td>#2 most wanted</td>
+                        <td>Lower ranking</td>
+                        <td>Rising</td>
+                        <td>Embedded, Lightweight</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MongoDB</strong></td>
+                        <td>40.8% (NoSQL leader)</td>
+                        <td>41.5%</td>
+                        <td>-0.7% (only negative)</td>
+                        <td>NoSQL, Document-based</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Redis</strong></td>
+                        <td>Growing</td>
+                        <td>Lower</td>
+                        <td>+8%</td>
+                        <td>In-memory, Key-value</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MS SQL Server</strong></td>
+                        <td>21.3%</td>
+                        <td>-</td>
+                        <td>Stable</td>
+                        <td>Relational, Enterprise</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Supabase</strong></td>
+                        <td>6% (2025)</td>
+                        <td>3.8% (2024), 2.6% (2023)</td>
+                        <td>Exponential</td>
+                        <td>PostgreSQL-based, Firebase alternative</td>
+                    </tr>
+                    <tr>
+                        <td><strong>DuckDB</strong></td>
+                        <td>Emerging</td>
+                        <td>-</td>
+                        <td>Exponential</td>
+                        <td>Analytical, In-process</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>4.2 PostgreSQL Dominance: The Database Revolution</h3>
+            
+            <div class="key-finding">
+                <h4>🚀 PostgreSQL: The Clear Winner of 2025</h4>
+                <p><strong>PostgreSQL telah mendominasi dunia database dengan pertumbuhan terbesar dalam sejarahnya.</strong></p>
+                
+                <strong>Key Metrics:</strong>
+                <ul>
+                    <li>Pertumbuhan +6.9 poin (48.7% → 55.6%) - largest annual expansion ever</li>
+                    <li>58.2% usage di kalangan professional developers</li>
+                    <li>46.5% "most wanted database" - #1 selama 4 tahun berturut-turut</li>
+                    <li>Gap 18.6% dari MySQL di professional developers</li>
+                </ul>
+
+                <strong>Why PostgreSQL Wins:</strong>
+                <ul>
+                    <li><strong>AI Wave Impact:</strong> Vector database capabilities (pgvector) untuk AI applications</li>
+                    <li><strong>Feature-Rich:</strong> Advanced features (JSONB, full-text search, spatial data)</li>
+                    <li><strong>ACID Compliance:</strong> Reliability untuk mission-critical applications</li>
+                    <li><strong>Extensibility:</strong> Custom functions, types, dan extensions</li>
+                    <li><strong>Community:</strong> Strong open-source community dan corporate backing</li>
+                </ul>
+            </div>
+
+            <h3>4.3 Database Analysis</h3>
+            
+            <h4>MySQL: The Legacy Leader Under Pressure</h4>
+            <div class="stat-box">
+                <strong>Current State:</strong>
+                <ul>
+                    <li>52.5% market share masih tertinggi overall</li>
+                    <li>Turun dari #2 ke #4 dalam "most wanted database"</li>
+                    <li>Tetap dominan untuk CMS dan web applications</li>
+                </ul>
+                <strong>Challenges:</strong>
+                <ul>
+                    <li>Developer desire menurun vs PostgreSQL</li>
+                    <li>Feature gap dengan PostgreSQL semakin lebar</li>
+                    <li>Migration trend: Teams moving from MySQL to PostgreSQL</li>
+                </ul>
+            </div>
+
+            <h4>MongoDB: The NoSQL Leader Facing Headwinds</h4>
+            <div class="stat-box">
+                <strong>Concerning Trends:</strong>
+                <ul>
+                    <li>Only major database dengan negative growth (-0.7%)</li>
+                    <li>Turun dari #1 "most wanted" (2017-2020) ke #5 (2025)</li>
+                    <li>PostgreSQL's JSONB capabilities competing directly</li>
+                </ul>
+                <strong>Why the Decline:</strong>
+                <ul>
+                    <li>PostgreSQL offering similar flexibility dengan JSONB</li>
+                    <li>ACID compliance concerns untuk critical applications</li>
+                    <li>Schema-less challenges di production at scale</li>
+                </ul>
+                <strong>Still Relevant For:</strong>
+                <ul>
+                    <li>Truly unstructured data</li>
+                    <li>Rapid prototyping dengan changing schemas</li>
+                    <li>Horizontal scaling needs</li>
+                </ul>
+            </div>
+
+            <h4>Redis: The Caching Champion</h4>
+            <div class="stat-box">
+                <strong>Growth Drivers:</strong>
+                <ul>
+                    <li>+8% growth reflecting importance dalam modern architectures</li>
+                    <li>In-memory performance essential untuk real-time features</li>
+                    <li>Versatile use cases: caching, sessions, pub/sub, queues</li>
+                </ul>
+            </div>
+
+            <h4>Emerging Databases</h4>
+            <div class="stat-box">
+                <strong>Supabase:</strong>
+                <ul>
+                    <li>Growth: 2.6% (2023) → 3.8% (2024) → 6% (2025)</li>
+                    <li>Open-source Firebase alternative</li>
+                    <li>Built on PostgreSQL dengan real-time capabilities</li>
+                    <li>Developer-friendly dengan excellent DX</li>
+                </ul>
+                <strong>DuckDB:</strong>
+                <ul>
+                    <li>Analytical database untuk OLAP workloads</li>
+                    <li>In-process SQL untuk data analysis</li>
+                    <li>Competing dengan pandas untuk data science workflows</li>
+                </ul>
+                <strong>SQLite:</strong>
+                <ul>
+                    <li>Naik ke #2 "most wanted database"</li>
+                    <li>Perfect untuk embedded systems dan edge computing</li>
+                    <li>Zero-configuration appeal</li>
+                </ul>
+            </div>
+
+            <h3>4.4 Database Selection Guide 2025</h3>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Use Case</th>
+                        <th>Recommended Database</th>
+                        <th>Rationale</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>General Web Applications</td>
+                        <td>PostgreSQL</td>
+                        <td>Feature-rich, reliable, excellent performance</td>
+                    </tr>
+                    <tr>
+                        <td>AI/ML Applications</td>
+                        <td>PostgreSQL (pgvector)</td>
+                        <td>Vector database capabilities, JSONB for flexible data</td>
+                    </tr>
+                    <tr>
+                        <td>High-Performance Caching</td>
+                        <td>Redis</td>
+                        <td>In-memory speed, versatile data structures</td>
+                    </tr>
+                    <tr>
+                        <td>Document-Heavy Apps</td>
+                        <td>PostgreSQL (JSONB) or MongoDB</td>
+                        <td>Flexible schema dengan reliability (PG) or pure NoSQL (Mongo)</td>
+                    </tr>
+                    <tr>
+                        <td>Real-time Applications</td>
+                        <td>Supabase, Firebase</td>
+                        <td>Real-time subscriptions, easy setup</td>
+                    </tr>
+                    <tr>
+                        <td>Analytics & Data Warehousing</td>
+                        <td>DuckDB, ClickHouse</td>
+                        <td>Optimized untuk OLAP queries</td>
+                    </tr>
+                    <tr>
+                        <td>Embedded & Edge Computing</td>
+                        <td>SQLite</td>
+                        <td>Lightweight, zero-configuration, reliable</td>
+                    </tr>
+                    <tr>
+                        <td>Legacy CMS (WordPress, etc)</td>
+                        <td>MySQL</td>
+                        <td>Ecosystem compatibility, proven track record</td>
+                    </tr>
+                    <tr>
+                        <td>Enterprise Windows Apps</td>
+                        <td>MS SQL Server</td>
+                        <td>.NET integration, enterprise support</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>4.5 Sumber Data</h3>
+            <div class="sources-section">
+                <a href="https://survey.stackoverflow.co/2025/technology" class="source-link" target="_blank">Stack Overflow Developer Survey 2025</a>
+                <a href="https://vonng.com/en/pg/so2025-pg/" class="source-link" target="_blank">PostgreSQL Has Dominated the Database World - Vonng</a>
+                <a href="https://www.liquibase.com/" class="source-link" target="_blank">PostgreSQL vs MySQL 2025 - Liquibase</a>
+                <a href="https://statisticsanddata.org/" class="source-link" target="_blank">Most Popular Backend Frameworks 2012/2025</a>
+            </div>
+
+            <!-- SECTION 5: KEY FINDINGS -->
+            <h2>5. TEMUAN KUNCI DAN REKOMENDASI</h2>
+            
+            <h3>5.1 Major Technology Shifts 2025</h3>
+            
+            <div class="key-finding">
+                <h4>1️⃣ Python's AI-Driven Acceleration</h4>
+                <ul>
+                    <li>+7 poin pertumbuhan terbesar untuk bahasa major</li>
+                    <li>Overtook JavaScript di GitHub untuk pertama kalinya</li>
+                    <li>64,000+ job openings di US (tertinggi)</li>
+                    <li>Driven by: AI/ML boom, data science demand, backend versatility</li>
+                </ul>
+            </div>
+
+            <div class="key-finding">
+                <h4>2️⃣ TypeScript Becomes The Standard</h4>
+                <ul>
+                    <li>From optional tool → industry standard dalam 3 tahun</li>
+                    <li>Most-used language di GitHub (by contributors) - first time ever</li>
+                    <li>Default choice untuk Next.js, NestJS, dan major frameworks</li>
+                    <li>78% satisfaction rate - developers want to keep using it</li>
+                </ul>
+            </div>
+
+            <div class="key-finding">
+                <h4>3️⃣ PostgreSQL's Complete Dominance</h4>
+                <ul>
+                    <li>+6.9 poin - largest annual expansion dalam sejarah</li>
+                    <li>#1 most wanted database selama 4 tahun berturut-turut</li>
+                    <li>All databases migrating to PostgreSQL - industry consensus</li>
+                    <li>AI wave impact: pgvector untuk vector database capabilities</li>
+                </ul>
+            </div>
+
+            <div class="key-finding">
+                <h4>4️⃣ Docker Universalization</h4>
+                <ul>
+                    <li>+17 poin jump - largest single-year increase</li>
+                    <li>71.1% adoption - near-universal developer tool</li>
+                    <li>Containerization now essential skill</li>
+                </ul>
+            </div>
+
+            <div class="key-finding">
+                <h4>5️⃣ Performance-First Frontend Movement</h4>
+                <ul>
+                    <li>Svelte: 62.4% admiration (highest for any framework)</li>
+                    <li>Developers moving from virtual DOM to compiler-based approaches</li>
+                    <li>Server-side rendering (SSR) becoming default</li>
+                    <li>Bundle size optimization critical for web vitals</li>
+                </ul>
+            </div>
+
+            <h3>5.2 Rekomendasi Teknologi Stack 2025</h3>
+            
+            <h4>🎯 For Startups & MVPs</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Layer</th>
+                        <th>Recommended</th>
+                        <th>Alternative</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Frontend</td>
+                        <td>Next.js (React + TypeScript)</td>
+                        <td>Astro, SvelteKit</td>
+                    </tr>
+                    <tr>
+                        <td>Backend</td>
+                        <td>Python (FastAPI) or Node.js (NestJS)</td>
+                        <td>Go, Ruby on Rails</td>
+                    </tr>
+                    <tr>
+                        <td>Database</td>
+                        <td>PostgreSQL + Redis</td>
+                        <td>Supabase (all-in-one)</td>
+                    </tr>
+                    <tr>
+                        <td>Deployment</td>
+                        <td>Docker + Vercel/Railway</td>
+                        <td>Kubernetes untuk scale</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>🏢 For Enterprise Applications</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Layer</th>
+                        <th>Recommended</th>
+                        <th>Alternative</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Frontend</td>
+                        <td>Angular or React (TypeScript)</td>
+                        <td>Vue.js</td>
+                    </tr>
+                    <tr>
+                        <td>Backend</td>
+                        <td>Java (Spring Boot) or C# (.NET)</td>
+                        <td>Node.js (NestJS), Go</td>
+                    </tr>
+                    <tr>
+                        <td>Database</td>
+                        <td>PostgreSQL or MS SQL Server</td>
+                        <td>Oracle untuk legacy</td>
+                    </tr>
+                    <tr>
+                        <td>Cache</td>
+                        <td>Redis</td>
+                        <td>Memcached</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>🤖 For AI/ML Applications</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Layer</th>
+                        <th>Recommended</th>
+                        <th>Why</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Primary Language</td>
+                        <td>Python</td>
+                        <td>TensorFlow, PyTorch, scikit-learn</td>
+                    </tr>
+                    <tr>
+                        <td>API Layer</td>
+                        <td>FastAPI</td>
+                        <td>Async support, auto docs, performance</td>
+                    </tr>
+                    <tr>
+                        <td>Database</td>
+                        <td>PostgreSQL (pgvector)</td>
+                        <td>Vector database untuk embeddings</td>
+                    </tr>
+                    <tr>
+                        <td>Frontend</td>
+                        <td>Next.js</td>
+                        <td>SSR untuk SEO, TypeScript untuk safety</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>⚡ For High-Performance Systems</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Layer</th>
+                        <th>Recommended</th>
+                        <th>Why</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Backend</td>
+                        <td>Go or Rust</td>
+                        <td>Low latency, high throughput, memory safety</td>
+                    </tr>
+                    <tr>
+                        <td>Database</td>
+                        <td>PostgreSQL + Redis</td>
+                        <td>ACID + in-memory speed</td>
+                    </tr>
+                    <tr>
+                        <td>Messaging</td>
+                        <td>Kafka, RabbitMQ</td>
+                        <td>Event-driven architecture</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>5.3 Learning Path Recommendations 2025</h3>
+            
+            <h4>👶 For Beginners</h4>
+            <ol>
+                <li><strong>Start:</strong> HTML, CSS, JavaScript fundamentals</li>
+                <li><strong>Then:</strong> React basics atau Vue.js</li>
+                <li><strong>Backend:</strong> Node.js (Express) atau Python (Flask)</li>
+                <li><strong>Database:</strong> PostgreSQL</li>
+                <li><strong>Advanced:</strong> TypeScript, Next.js, Docker</li>
+            </ol>
+
+            <h4>💼 For Career Growth</h4>
+            <ul>
+                <li><strong>High Demand + High Pay:</strong> Python (AI/ML focus), Go, Rust</li>
+                <li><strong>Enterprise Opportunities:</strong> Java, C#, TypeScript</li>
+                <li><strong>Full-Stack:</strong> JavaScript/TypeScript (frontend + backend)</li>
+                <li><strong>Emerging:</strong> WebAssembly, Deno, Bun</li>
+            </ul>
+
+            <h4>🎓 For Data Scientists</h4>
+            <ol>
+                <li>Python (core language)</li>
+                <li>SQL dan PostgreSQL</li>
+                <li>R (untuk statistical analysis)</li>
+                <li>Scala (untuk big data dengan Spark)</li>
+            </ol>
+
+            <!-- SECTION 6: SOURCES -->
+            <h2>6. SUMBER DATA LENGKAP</h2>
+            
+            <div class="sources-section">
+                <h3>📚 Survei dan Index Utama</h3>
+                <a href="https://survey.stackoverflow.co/2025/technology" class="source-link" target="_blank">Stack Overflow Developer Survey 2025 (49,000+ responden, 177 negara)</a>
+                <a href="https://www.tiobe.com/tiobe-index/" class="source-link" target="_blank">TIOBE Programming Community Index</a>
+                <a href="https://pypl.github.io/" class="source-link" target="_blank">PYPL PopularitY of Programming Language Index</a>
+                <a href="https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/" class="source-link" target="_blank">State of JavaScript 2025</a>
+                
+                <h3>📊 Programming Languages</h3>
+                <a href="https://www.secondtalent.com/resources/top-programming-usage-statistics/" class="source-link" target="_blank">Top Programming Usage Statistics 2025 - Second Talent</a>
+                <a href="https://business.daily.dev/resources/programming-language-trends-what-developers-are-using-now" class="source-link" target="_blank">Programming Language Trends 2025 - Daily.dev</a>
+                <a href="https://www.index.dev/blog/most-popular-programming-languages-" class="source-link" target="_blank">20 Most Popular Programming Languages - Index.dev</a>
+                <a href="https://lemon.io/blog/most-popular-programming-languages/" class="source-link" target="_blank">Top Programming Languages to Learn 2025 - Lemon.io</a>
+                <a href="https://www.artsyltech.com/blog/the-evolution-of-programming-languages-in-2025-most-popular-coding-languages-in-the-world" class="source-link" target="_blank">Evolution of Programming Languages 2025 - Artsyl</a>
+                <a href="https://codegnan.com/programming-language-popularity-statistics/" class="source-link" target="_blank">Programming Language Popularity Statistics 2026 - Codegnan</a>
+                <a href="https://shakuro.com/blog/what-are-the-most-popular-programming-languages-in-the-usa" class="source-link" target="_blank">Most Popular Programming Languages in USA - Shakuro</a>
+                <a href="https://rubyroidlabs.com/blog/2025/10/most-popular-programming-languages/" class="source-link" target="_blank">Best Programming Languages 2025-2030 - RubyroidLabs</a>
+                <a href="https://business.daily.dev/resources/computer-language-rankings-the-most-popular-programming-languages" class="source-link" target="_blank">Computer Language Rankings 2025 - Daily.dev</a>
+                <a href="https://digiscorp.com/which-programming-language-is-most-in-demand-in-2025/" class="source-link" target="_blank">Most In-Demand Languages 2025 - Digiscorp</a>
+                <a href="https://www.itransition.com/developers/in-demand-programming-languages" class="source-link" target="_blank">14 Most In-demand Languages 2026 - iTransition</a>
+                <a href="https://www.trytami.com/p/most-popular-technologies-in-2025" class="source-link" target="_blank">Most Popular Technologies 2025 - Tami</a>
+                
+                <h3>🎨 Frontend Languages & Frameworks</h3>
+                <a href="https://roadmap.sh/frontend/languages" class="source-link" target="_blank">Frontend Languages Roadmap - Roadmap.sh</a>
+                <a href="https://www.carmatec.com/blog/typescript-vs-javascript-which-one-to-choose/" class="source-link" target="_blank">TypeScript vs JavaScript 2025 - Carmatec</a>
+                <a href="https://www.aalpha.net/blog/typescript-vs-javascript-differences/" class="source-link" target="_blank">TypeScript vs JavaScript Differences - Aalpha</a>
+                <a href="https://litslink.com/blog/6-best-front-end-web-development-languages-in-2024" class="source-link" target="_blank">Best Frontend Languages 2025 - Litslink</a>
+                <a href="https://www.hellobizmia.com/insights/best-frontend-languages" class="source-link" target="_blank">14 Best Frontend Languages - Bizmia</a>
+                <a href="https://kaopiz.com/en/articles/web-application-languages/" class="source-link" target="_blank">Top 15 Web Application Languages - Kaopiz</a>
+                <a href="https://www.igmguru.com/blog/top-front-end-languages" class="source-link" target="_blank">Top 8 Frontend Languages - IGMGuru</a>
+                <a href="https://javascript.plainenglish.io/javascript-vs-typescript-which-should-you-learn-in-2024-2025-9e211e650e4c" class="source-link" target="_blank">JavaScript vs TypeScript 2024/2025 - Plain English</a>
+                <a href="https://leeddev.io/frontend-languages/" class="source-link" target="_blank">Best 10 Essential Frontend Languages - Leeddev</a>
+                <a href="https://www.curotec.com/insights/typescript-vs-javascript/" class="source-link" target="_blank">TypeScript vs JavaScript 2025 - Curotec</a>
+                <a href="https://tsh.io/blog/javascript-frameworks-frontend-development" class="source-link" target="_blank">JavaScript Frameworks 2025 - TSH.io</a>
+                
+                <h3>⚙️ Backend Languages & Frameworks</h3>
+                <a href="https://www.ishir.com/blog/75047/your-guide-to-the-top-15-backend-languages-for-2023.htm" class="source-link" target="_blank">Top Backend Languages 2025 - ISHIR</a>
+                <a href="https://talent500.com/blog/backend-2025-nodejs-python-go-java-comparison/" class="source-link" target="_blank">Backend 2025: Node.js vs Python vs Go vs Java - Talent500</a>
+                <a href="https://www.zibtek.com/blog/best-backend-languages-and-frameworks-for-web-projects-in-2025/" class="source-link" target="_blank">Best Backend Languages & Frameworks - Zibtek</a>
+                <a href="https://www.netguru.com/blog/backend-frameworks" class="source-link" target="_blank">Most Popular Backend Frameworks - Netguru</a>
+                <a href="https://statisticsanddata.org/" class="source-link" target="_blank">Backend Frameworks Statistics - Statistics and Data</a>
+                <a href="https://strapi.io/blog/frameworks-for-javascript-app-developlemt" class="source-link" target="_blank">JavaScript App Frameworks - Strapi</a>
+                
+                <h3>🗄️ Databases</h3>
+                <a href="https://vonng.com/en/pg/so2025-pg/" class="source-link" target="_blank">PostgreSQL Has Dominated the Database World - Vonng</a>
+                <a href="https://www.liquibase.com/" class="source-link" target="_blank">PostgreSQL vs MySQL 2025 - Liquibase</a>
+                <a href="https://www.frontendtrends.com/" class="source-link" target="_blank">JS Framework Stats & Trends 2025 - FrontendTrends</a>
+                <a href="https://www.zenrows.com/blog/javascript-usage-statistics" class="source-link" target="_blank">JavaScript Usage Statistics - ZenRows</a>
+            </div>
+
+            <h2>7. METODOLOGI</h2>
+            
+            <h3>7.1 Sumber Data</h3>
+            <p>Laporan ini disusun menggunakan data dari berbagai sumber terpercaya:</p>
+            <ul>
+                <li><strong>Stack Overflow Developer Survey 2025:</strong> 49,000+ responden dari 177 negara, survei developer terbesar dan paling komprehensif</li>
+                <li><strong>TIOBE Programming Community Index:</strong> Berdasarkan search engine popularity dari Google, Amazon, Wikipedia, Bing, dan 20+ search engines lainnya</li>
+                <li><strong>PYPL (PopularitY of Programming Language):</strong> Berdasarkan Google search trends untuk tutorial bahasa pemrograman</li>
+                <li><strong>State of JavaScript 2025:</strong> Survey tahunan tentang ekosistem JavaScript</li>
+                <li><strong>GitHub Archive:</strong> Data aktivitas developer, contributors, dan project popularity</li>
+                <li><strong>DB-Engines Ranking:</strong> Database popularity berdasarkan multiple factors</li>
+            </ul>
+
+            <h3>7.2 Catatan Penting</h3>
+            <ul>
+                <li>Semua data yang digunakan adalah yang paling terbaru dari periode 2024-2025</li>
+                <li>Persentase dan statistik berasal dari survei resmi dengan sampel size yang signifikan</li>
+                <li>Data dari berbagai sumber dapat menunjukkan angka berbeda karena perbedaan metodologi pengukuran</li>
+                <li>Tren dan rekomendasi didasarkan pada data agregat dari multiple sources untuk akurasi maksimal</li>
+            </ul>
+
+            <h2>8. KESIMPULAN</h2>
+            
+            <p>Teknologi web development di tahun 2025 menunjukkan beberapa tren yang sangat jelas:</p>
+
+            <div class="key-finding">
+                <h4>🎯 Key Takeaways:</h4>
+                <ol>
+                    <li><strong>Python's AI-Driven Dominance:</strong> Python mengalami pertumbuhan terbesar (+7 poin) didorong oleh AI/ML boom dan menjadi bahasa paling in-demand dengan 64,000+ job openings</li>
+                    
+                    <li><strong>JavaScript/TypeScript Full-Stack Supremacy:</strong> JavaScript tetap #1 most-used (66%), sementara TypeScript menjadi standar enterprise dan most-used di GitHub by contributors</li>
+                    
+                    <li><strong>PostgreSQL Database Revolution:</strong> PostgreSQL mendominasi total dengan pertumbuhan terbesar (+6.9 poin), menjadi #1 most wanted selama 4 tahun, didorong AI wave dan vector database capabilities</li>
+                    
+                    <li><strong>Performance-First Frontend:</strong> Movement dari virtual DOM ke compiler-based approaches (Svelte 62.4% admiration), dengan SSR menjadi standard via Next.js</li>
+                    
+                    <li><strong>Containerization Universal:</strong> Docker melonjak +17 poin menjadi near-universal (71.1%), membuat containerization essential skill</li>
+                    
+                    <li><strong>Go & Rust Rising:</strong> Go naik ke #7 TIOBE (dari #11), Rust #1 most admired (72%), keduanya driven by cloud-native dan performance needs</li>
+                    
+                    <li><strong>Framework Stability:</strong> Ekosistem stabil dengan developers rata-rata hanya menggunakan 2.6 frontend frameworks, membantah mitos "framework fatigue"</li>
+                </ol>
+            </div>
+
+            <p><strong>Bottom Line:</strong> Stack yang paling future-proof untuk 2025 adalah <span class="highlight">TypeScript (frontend + backend)</span>, <span class="highlight">Next.js/React</span> untuk frontend, <span class="highlight">Python atau Node.js</span> untuk backend, dan <span class="highlight">PostgreSQL + Redis</span> untuk database layer. Untuk performance-critical applications, pertimbangkan <span class="highlight">Go atau Rust</span>.</p>
+
+        </div>
+
+        <footer>
+            <p>&copy; 2025 | Laporan Teknologi Web Development | Data dikompilasi dari Stack Overflow, TIOBE, PYPL, State of JavaScript, dan 25+ sumber terpercaya lainnya</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Semua link sumber tersedia di dalam dokumen untuk verifikasi data</p>
+        </footer>
+    </div>
+</body>
+</html>
